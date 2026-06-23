@@ -1,0 +1,153 @@
+DISTRIBUTION AGREEMENT
+
+This Distribution Agreement ("Agreement") is entered into as of March 1, 2024
+("Effective Date") by and between:
+
+Apex Manufacturing Corp., a Michigan corporation with its principal place of
+business at 500 Industrial Parkway, Detroit, MI 48201 ("Manufacturer"), and
+
+Zenith Distribution LLC, a Ohio limited liability company with its principal
+place of business at 200 Commerce Drive, Columbus, OH 43215 ("Distributor").
+
+RECITALS
+
+Manufacturer desires to appoint Distributor as a non-exclusive distributor of
+its products within the Territory, and Distributor desires to accept such
+appointment on the terms and conditions set forth herein.
+
+1. APPOINTMENT AND TERRITORY
+
+1.1 Appointment. Manufacturer hereby appoints Distributor as a non-exclusive
+distributor of the Products (as defined herein) within the Territory.
+
+1.2 Territory. The territory covered by this Agreement shall be the states of
+Ohio, Indiana, and Kentucky ("Territory"). Distributor shall not solicit orders
+from or sell Products to customers outside the Territory without prior written
+consent of Manufacturer.
+
+1.3 Products. "Products" means all hardware components and industrial equipment
+listed in Exhibit A, as may be updated by Manufacturer from time to time upon
+thirty (30) days written notice to Distributor.
+
+2. TERM
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and
+continue for a period of two (2) years ("Initial Term").
+
+2.2 Renewal. This Agreement shall automatically renew for successive one (1)
+year terms unless either party provides written notice of non-renewal at least
+sixty (60) days prior to the end of the then-current term.
+
+3. ORDERS AND PRICING
+
+3.1 Purchase Orders. Distributor shall submit purchase orders to Manufacturer
+specifying the Products, quantities, and requested delivery dates.
+
+3.2 Pricing. Manufacturer shall provide Distributor with a current price list.
+Manufacturer may modify pricing upon forty-five (45) days prior written notice.
+
+3.3 Minimum Purchase. Distributor agrees to purchase a minimum of $250,000 in
+Products per calendar year ("Minimum Purchase Commitment").
+
+4. DELIVERY AND RISK OF LOSS
+
+4.1 Delivery Terms. All Products shall be delivered FOB Manufacturer's facility
+in Detroit, Michigan. Risk of loss transfers to Distributor upon delivery to the
+carrier.
+
+4.2 Lead Times. Standard lead time is four (4) to six (6) weeks from order
+confirmation. Manufacturer shall use commercially reasonable efforts to meet
+requested delivery dates.
+
+5. PAYMENT TERMS
+
+5.1 Payment. Distributor shall pay all invoices within thirty (30) days of the
+invoice date. Late payments shall accrue interest at 1.5% per month.
+
+5.2 Credit Limit. Distributor's initial credit limit is $150,000. Manufacturer
+may adjust the credit limit upon thirty (30) days written notice.
+
+6. INTELLECTUAL PROPERTY
+
+6.1 License. Manufacturer grants Distributor a limited, non-exclusive,
+non-transferable license to use Manufacturer's trademarks and logos solely for
+the purpose of marketing and selling the Products within the Territory during the
+term of this Agreement.
+
+6.2 Restrictions. Distributor shall not modify, reverse engineer, or create
+derivative works based on any Products or Manufacturer intellectual property.
+
+7. CONFIDENTIALITY
+
+7.1 Confidential Information. Each party agrees to hold the other party's
+Confidential Information in strict confidence. Confidential Information includes
+pricing, customer lists, technical specifications, and business strategies.
+
+7.2 Duration. Confidentiality obligations shall survive termination of this
+Agreement for a period of three (3) years.
+
+8. NON-COMPETE
+
+8.1 Restriction. During the term of this Agreement and for a period of twelve
+(12) months following termination, Distributor shall not distribute or sell
+products that directly compete with the Products within the Territory without
+prior written consent of Manufacturer.
+
+9. INDEMNIFICATION
+
+9.1 Manufacturer Indemnification. Manufacturer shall indemnify and hold harmless
+Distributor from claims arising from defects in the Products as manufactured.
+
+9.2 Distributor Indemnification. Distributor shall indemnify and hold harmless
+Manufacturer from claims arising from Distributor's marketing, sale, or
+distribution of the Products.
+
+10. LIMITATION OF LIABILITY
+
+10.1 Liability Cap. Neither party's aggregate liability under this Agreement
+shall exceed the total amount paid by Distributor to Manufacturer in the twelve
+(12) months immediately preceding the claim giving rise to liability, or
+$300,000, whichever is greater.
+
+10.2 Exclusion of Consequential Damages. Neither party shall be liable for
+indirect, incidental, special, or consequential damages.
+
+11. TERMINATION
+
+11.1 Termination for Convenience. Either party may terminate this Agreement upon
+ninety (90) days prior written notice to the other party.
+
+11.2 Termination for Cause. Either party may terminate this Agreement immediately
+upon written notice if the other party materially breaches this Agreement and
+fails to cure such breach within thirty (30) days of written notice.
+
+11.3 Effect of Termination. Upon termination, Distributor shall promptly return
+or destroy all Confidential Information and cease using Manufacturer's
+trademarks.
+
+12. GOVERNING LAW
+
+12.1 This Agreement shall be governed by the laws of the State of Michigan,
+without regard to conflict of laws principles. Any disputes shall be resolved in
+the state or federal courts located in Wayne County, Michigan.
+
+13. GENERAL PROVISIONS
+
+13.1 Entire Agreement. This Agreement constitutes the entire agreement between
+the parties with respect to its subject matter.
+
+13.2 Amendment. This Agreement may only be amended by a written instrument
+signed by both parties.
+
+13.3 Assignment. Neither party may assign this Agreement without the prior
+written consent of the other party, which shall not be unreasonably withheld.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective
+Date.
+
+APEX MANUFACTURING CORP.          ZENITH DISTRIBUTION LLC
+
+By: ___________________________   By: ___________________________
+Name: Robert Chen                 Name: Sarah Mitchell
+Title: Chief Executive Officer    Title: Managing Member
+Date: March 1, 2024               Date: March 1, 2024

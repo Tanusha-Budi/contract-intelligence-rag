@@ -1,0 +1,124 @@
+DATA PROCESSING AGREEMENT
+
+This Data Processing Agreement ("Agreement") is entered into as of July 1, 2024
+("Effective Date") by and between:
+
+Prism Analytics Corp., a Massachusetts corporation with offices at
+One Financial Center, Suite 1800, Boston, MA 02111 ("Processor"), and
+
+NorthStar Healthcare Systems Inc., a Minnesota corporation with offices at
+800 Nicollet Mall, Minneapolis, MN 55402 ("Controller").
+
+1. SCOPE AND PURPOSE
+
+1.1 Purpose. Processor shall process personal data on behalf of Controller solely
+for the purpose of providing data analytics and reporting services as described
+in Exhibit A attached hereto.
+
+1.2 Instructions. Processor shall process personal data only in accordance with
+Controller's documented instructions and this Agreement.
+
+2. TERM
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and continue
+for a period of two (2) years.
+
+2.2 Renewal. This Agreement shall automatically renew for successive one-year
+periods unless either party provides written notice of non-renewal at least
+sixty (60) days prior to the end of the then-current term.
+
+3. FEES AND PAYMENT
+
+3.1 Service Fees. Controller shall pay Processor a monthly fee of Fifteen Thousand
+Dollars ($15,000) for standard processing services.
+
+3.2 Additional Processing. Additional processing beyond agreed volumes shall be
+billed at $500 per additional processing unit per month.
+
+3.3 Payment Terms. Invoices are due within thirty (30) days of receipt.
+
+4. DATA PROTECTION OBLIGATIONS
+
+4.1 Security Measures. Processor shall implement appropriate technical and
+organizational measures to protect personal data against unauthorized access,
+disclosure, alteration, or destruction.
+
+4.2 Sub-processors. Processor shall not engage sub-processors without prior
+written approval from Controller. Processor shall impose equivalent data
+protection obligations on all approved sub-processors.
+
+4.3 Data Subject Rights. Processor shall assist Controller in fulfilling data
+subject rights requests (access, correction, deletion, portability) within
+five (5) business days of receiving a request.
+
+4.4 Breach Notification. Processor shall notify Controller of any personal data
+breach within twenty-four (24) hours of becoming aware of the breach.
+
+5. CONFIDENTIALITY
+
+5.1 Obligations. Each party agrees to maintain strict confidentiality of all
+personal data and business information shared under this Agreement.
+
+5.2 Duration. Confidentiality obligations shall survive termination of this
+Agreement for a period of seven (7) years, reflecting applicable healthcare
+data retention requirements.
+
+5.3 Personnel. Processor shall ensure that all personnel with access to personal
+data are bound by appropriate confidentiality obligations.
+
+6. DATA RETENTION AND DELETION
+
+6.1 Retention. Processor shall retain personal data only for as long as necessary
+to perform the Services or as required by applicable law.
+
+6.2 Deletion. Upon termination or upon Controller's request, Processor shall
+securely delete or return all personal data within fifteen (15) days.
+
+7. LIMITATION OF LIABILITY
+
+7.1 Cap. PROCESSOR'S AGGREGATE LIABILITY TO CONTROLLER ARISING OUT OF OR RELATED
+TO THIS AGREEMENT SHALL NOT EXCEED THE TOTAL FEES PAID BY CONTROLLER IN THE
+SIX (6) MONTHS PRECEDING THE CLAIM, BUT IN NO EVENT MORE THAN NINETY THOUSAND
+DOLLARS ($90,000).
+
+7.2 Exclusion. NEITHER PARTY SHALL BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL,
+OR CONSEQUENTIAL DAMAGES, EXCEPT IN CASES OF GROSS NEGLIGENCE OR WILFUL
+MISCONDUCT.
+
+8. INDEMNIFICATION
+
+8.1 By Processor. Processor shall indemnify Controller from any regulatory fines,
+penalties, or third-party claims arising from Processor's breach of its data
+protection obligations under this Agreement.
+
+8.2 By Controller. Controller shall indemnify Processor from any third-party
+claims arising from Controller's unlawful processing instructions or violation
+of applicable data protection laws.
+
+9. TERMINATION
+
+9.1 Termination for Convenience. Either party may terminate this Agreement upon
+forty-five (45) days prior written notice to the other party.
+
+9.2 Termination for Cause. Either party may terminate immediately upon written
+notice if the other party materially breaches this Agreement or any applicable
+data protection law and fails to cure such breach within ten (10) days.
+
+9.3 Regulatory Termination. Controller may terminate immediately if continued
+processing would violate applicable healthcare or data protection regulations.
+
+10. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the Commonwealth of Massachusetts.
+Any disputes shall be resolved by binding arbitration in Boston, Massachusetts,
+under AAA Commercial Arbitration Rules.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first
+written above.
+
+PRISM ANALYTICS CORP.                  NORTHSTAR HEALTHCARE SYSTEMS INC.
+
+By: _________________________          By: _________________________
+Name: Aisha Kamara                     Name: Gregory Walsh
+Title: Chief Data Officer              Title: Chief Information Officer
+Date: July 1, 2024                     Date: July 1, 2024

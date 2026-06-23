@@ -1,0 +1,93 @@
+NON-DISCLOSURE AGREEMENT
+
+This Non-Disclosure Agreement ("Agreement") is entered into as of January 15, 2024
+("Effective Date") by and between:
+
+TechCorp Inc., a Delaware corporation with its principal place of business at
+500 Innovation Drive, Wilmington, DE 19801 ("Disclosing Party"), and
+
+Innovate Solutions Ltd., a New York limited liability company with its principal
+place of business at 200 Park Avenue, New York, NY 10166 ("Receiving Party").
+
+RECITALS
+
+The parties desire to explore a potential business relationship involving joint
+product development in the field of artificial intelligence and machine learning
+("Purpose"). In connection with such exploration, the Disclosing Party may disclose
+certain confidential and proprietary information to the Receiving Party.
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+
+"Confidential Information" means any and all information or data that has or could
+have commercial value or other utility in the business in which Disclosing Party is
+engaged. This includes, without limitation, technical data, trade secrets, know-how,
+research, product plans, products, services, customers, customer lists, markets,
+software, developments, inventions, processes, formulas, technology, designs,
+drawings, engineering, marketing, finances, or other business information.
+
+2. OBLIGATIONS OF RECEIVING PARTY
+
+The Receiving Party agrees to:
+(a) hold the Confidential Information in strict confidence;
+(b) not disclose the Confidential Information to any third party without prior
+    written consent of the Disclosing Party;
+(c) use the Confidential Information solely for the Purpose;
+(d) limit access to the Confidential Information to its employees, agents, and
+    contractors who have a need to know and who are bound by confidentiality
+    obligations no less restrictive than those herein.
+
+3. TERM AND DURATION OF CONFIDENTIALITY
+
+This Agreement shall commence on the Effective Date and shall remain in effect for
+a period of three (3) years from the Effective Date ("Term"). The confidentiality
+obligations set forth in Section 2 shall survive the termination or expiration of
+this Agreement and remain binding for a period of five (5) years from the date of
+disclosure of each item of Confidential Information.
+
+4. TERMINATION
+
+Either party may terminate this Agreement upon thirty (30) days prior written notice
+to the other party. Upon termination, the Receiving Party shall promptly return or
+destroy all Confidential Information and certify such destruction in writing within
+fifteen (15) days of termination.
+
+5. EXCEPTIONS
+
+The confidentiality obligations shall not apply to information that:
+(a) is or becomes publicly available through no fault of the Receiving Party;
+(b) was rightfully known to the Receiving Party prior to disclosure;
+(c) is independently developed by the Receiving Party without use of Confidential
+    Information;
+(d) is required to be disclosed by law or court order, provided the Receiving Party
+    gives prompt written notice to the Disclosing Party.
+
+6. GOVERNING LAW AND JURISDICTION
+
+This Agreement shall be governed by and construed in accordance with the laws of
+the State of Delaware, without regard to its conflict of law provisions. Any dispute
+arising out of or relating to this Agreement shall be subject to the exclusive
+jurisdiction of the state and federal courts located in New Castle County, Delaware.
+
+7. REMEDIES
+
+The Receiving Party acknowledges that any breach of this Agreement may cause
+irreparable harm to the Disclosing Party for which monetary damages would be
+inadequate, and therefore the Disclosing Party shall be entitled to seek equitable
+relief, including injunction and specific performance, without the requirement of
+posting a bond or proving actual damages.
+
+8. ENTIRE AGREEMENT
+
+This Agreement constitutes the entire agreement between the parties with respect to
+the subject matter hereof and supersedes all prior negotiations, representations,
+warranties, and understandings.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first
+written above.
+
+TECHCORP INC.                           INNOVATE SOLUTIONS LTD.
+
+By: _________________________           By: _________________________
+Name: Sarah Mitchell                    Name: Raj Patel
+Title: Chief Executive Officer          Title: Managing Director
+Date: January 15, 2024                  Date: January 15, 2024

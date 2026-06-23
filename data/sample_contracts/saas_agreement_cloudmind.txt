@@ -1,0 +1,138 @@
+SOFTWARE AS A SERVICE AGREEMENT
+
+This SaaS Agreement ("Agreement") is entered into as of June 1, 2024
+("Effective Date") by and between:
+
+CloudMind Technologies Inc., a Colorado corporation with offices at
+1700 Lincoln Street, Suite 2500, Denver, CO 80203 ("Provider"), and
+
+Beacon Insurance Group LLC, a Connecticut corporation with offices at
+100 Constitution Plaza, Hartford, CT 06103 ("Customer").
+
+1. SERVICES
+
+1.1 SaaS Platform. Provider shall make available to Customer its cloud-based
+AI analytics platform ("Platform") via the internet on a subscription basis.
+
+1.2 Access. Provider grants Customer a non-exclusive, non-transferable right to
+access and use the Platform solely for Customer's internal business purposes.
+
+1.3 Support. Provider shall provide standard technical support during business
+hours (9 AM to 6 PM Mountain Time, Monday through Friday).
+
+2. TERM AND RENEWAL
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and continue
+for a period of one (1) year, expiring on May 31, 2025.
+
+2.2 Renewal. This Agreement shall automatically renew for successive one-year
+periods unless either party provides written notice of non-renewal at least
+thirty (30) days prior to the end of the then-current term.
+
+2.3 Fee Adjustment. Provider may adjust subscription fees upon renewal with at
+least sixty (60) days prior written notice.
+
+3. FEES AND PAYMENT
+
+3.1 Subscription Fee. Customer shall pay an annual subscription fee of One Hundred
+and Twenty Thousand Dollars ($120,000), invoiced annually in advance.
+
+3.2 Usage Overages. Usage exceeding the contracted limits shall be billed at
+$0.05 per additional API call, invoiced monthly.
+
+3.3 Payment Terms. Invoices are due within thirty (30) days of receipt.
+
+4. DATA AND PRIVACY
+
+4.1 Customer Data. Customer retains all rights to data it uploads to the Platform
+("Customer Data"). Provider shall not use Customer Data for any purpose other
+than providing the Services.
+
+4.2 Security. Provider shall implement and maintain commercially reasonable
+security measures to protect Customer Data.
+
+4.3 Data Deletion. Upon termination, Provider shall delete all Customer Data
+within thirty (30) days upon written request.
+
+5. CONFIDENTIALITY
+
+5.1 Obligations. Each party agrees to maintain the confidentiality of the other
+party's Confidential Information and not to use it for any purpose other than
+performing its obligations under this Agreement.
+
+5.2 Duration. Confidentiality obligations shall survive termination of this
+Agreement for a period of three (3) years.
+
+6. INTELLECTUAL PROPERTY
+
+6.1 Platform Ownership. Provider retains all rights in the Platform, including
+all underlying technology, algorithms, and models.
+
+6.2 Customer Data. Customer retains all rights in Customer Data. Provider is
+granted a limited license to process Customer Data solely to provide the Services.
+
+6.3 Feedback. Customer grants Provider a perpetual, royalty-free license to use
+any feedback or suggestions provided by Customer to improve the Platform.
+
+7. SERVICE LEVEL AGREEMENT
+
+7.1 Uptime. Provider commits to Platform availability of ninety-nine point five
+percent (99.5%) measured monthly, excluding scheduled maintenance.
+
+7.2 Scheduled Maintenance. Provider shall provide at least forty-eight (48) hours
+prior notice of scheduled maintenance windows.
+
+7.3 Credits. For each hour of downtime below the committed uptime, Customer shall
+receive a service credit equal to one day's subscription fee.
+
+8. LIMITATION OF LIABILITY
+
+8.1 Cap. PROVIDER'S AGGREGATE LIABILITY TO CUSTOMER ARISING OUT OF OR RELATED
+TO THIS AGREEMENT SHALL NOT EXCEED THE TOTAL SUBSCRIPTION FEES PAID BY CUSTOMER
+IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM, BUT IN NO EVENT MORE THAN ONE
+HUNDRED AND TWENTY THOUSAND DOLLARS ($120,000).
+
+8.2 Exclusion. IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR LOSS OF DATA, LOSS
+OF PROFITS, OR ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES.
+
+9. INDEMNIFICATION
+
+9.1 By Provider. Provider shall indemnify Customer against third-party claims
+alleging that the Platform infringes any intellectual property right.
+
+9.2 By Customer. Customer shall indemnify Provider against third-party claims
+arising from Customer's use of the Platform in violation of this Agreement or
+applicable law.
+
+10. TERMINATION
+
+10.1 Termination for Convenience. Either party may terminate this Agreement upon
+sixty (60) days prior written notice to the other party.
+
+10.2 Termination for Cause. Either party may terminate immediately upon written
+notice if the other party materially breaches this Agreement and fails to cure
+such breach within thirty (30) days of written notice.
+
+10.3 Termination for Non-Payment. Provider may suspend or terminate Customer's
+access upon fifteen (15) days notice if Customer fails to pay any undisputed
+amount due.
+
+10.4 Effect of Termination. Upon termination, Customer's right to access the
+Platform immediately ceases. Provider shall provide Customer with an export of
+Customer Data within thirty (30) days of termination.
+
+11. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the State of Colorado. Any
+disputes shall be resolved exclusively in the state or federal courts located
+in Denver, Colorado.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first
+written above.
+
+CLOUDMIND TECHNOLOGIES INC.           BEACON INSURANCE GROUP LLC
+
+By: _________________________          By: _________________________
+Name: Priya Nair                       Name: Thomas Gallagher
+Title: Chief Executive Officer         Title: Chief Technology Officer
+Date: June 1, 2024                     Date: June 1, 2024

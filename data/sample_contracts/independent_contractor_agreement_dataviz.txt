@@ -1,0 +1,114 @@
+INDEPENDENT CONTRACTOR AGREEMENT
+
+This Independent Contractor Agreement ("Agreement") is entered into as of April 5, 2024
+("Effective Date") by and between:
+
+NovaBuild Inc., a Texas limited liability company with its principal place of
+business at 600 Congress Avenue, Austin, TX 78701 ("Company"), and
+
+DataViz Consulting LLC, a Texas limited liability company with its principal place
+of business at 300 West 6th Street, Austin, TX 78701 ("Contractor").
+
+1. SERVICES
+
+Contractor shall provide data visualization, business intelligence dashboarding,
+and analytics consulting services as specified in individual project Statements
+of Work ("SOW"). Contractor shall have full control over the manner and means
+of performing the Services.
+
+2. INDEPENDENT CONTRACTOR STATUS
+
+Contractor is an independent contractor and not an employee, agent, joint venture
+partner, or partner of the Company. Contractor is solely responsible for all taxes,
+insurance, and benefits arising from its receipt of fees hereunder.
+
+3. COMPENSATION
+
+Company shall pay Contractor at a rate of Two Hundred Fifty Dollars ($250) per
+hour for time spent performing Services. Invoices shall be submitted monthly
+and paid within fifteen (15) days of receipt.
+
+4. TERM
+
+This Agreement shall commence on the Effective Date and continue until December 31,
+2024, unless earlier terminated pursuant to Section 8.
+
+5. CONFIDENTIALITY
+
+5.1 Obligation. Contractor agrees to maintain the confidentiality of all Company
+information, including but not limited to business strategies, customer data,
+financial information, product roadmaps, and technical specifications
+("Confidential Information").
+
+5.2 Duration. Contractor's confidentiality obligations shall continue for a period
+of two (2) years following the termination of this Agreement.
+
+5.3 Return of Materials. Upon termination, Contractor shall promptly return or
+destroy all Company materials and certify such return or destruction in writing.
+
+6. NON-COMPETE AND NON-SOLICITATION
+
+6.1 Non-Compete. For a period of six (6) months following termination of this
+Agreement, Contractor shall not directly or indirectly provide data visualization
+or business intelligence services to any direct competitor of the Company within
+the State of Texas.
+
+6.2 Non-Solicitation of Clients. For a period of twelve (12) months following
+termination, Contractor shall not solicit or accept business from any client of
+the Company with whom Contractor had material contact during the term of this
+Agreement.
+
+6.3 Non-Solicitation of Employees. For a period of twelve (12) months following
+termination, Contractor shall not recruit, solicit, or hire any employee of the
+Company.
+
+7. INTELLECTUAL PROPERTY
+
+All work product, inventions, developments, and deliverables created by Contractor
+in the performance of Services shall be considered works made for hire and shall
+be the sole and exclusive property of the Company. To the extent any such work
+does not qualify as a work made for hire, Contractor hereby irrevocably assigns
+all rights therein to the Company.
+
+8. TERMINATION
+
+8.1 Termination for Convenience. Either party may terminate this Agreement upon
+fourteen (14) days prior written notice to the other party.
+
+8.2 Termination for Cause. Either party may terminate this Agreement immediately
+upon written notice if the other party materially breaches this Agreement.
+
+8.3 Effect of Termination. Company shall pay Contractor for all Services satisfactorily
+performed through the date of termination.
+
+9. LIMITATION OF LIABILITY
+
+Contractor's liability to Company arising from or relating to this Agreement shall
+not exceed the total fees paid by Company to Contractor in the three (3) months
+preceding the claim giving rise to liability.
+
+10. INDEMNIFICATION
+
+10.1 By Contractor. Contractor shall indemnify and hold harmless Company from any
+claims, damages, or expenses (including reasonable attorneys' fees) arising from
+Contractor's negligence, wilful misconduct, or breach of this Agreement.
+
+10.2 By Company. Company shall indemnify and hold harmless Contractor from any
+claims arising from Company's use of deliverables in a manner not contemplated
+by this Agreement.
+
+11. GOVERNING LAW
+
+This Agreement shall be governed by and construed in accordance with the laws of
+the State of Texas. The parties consent to the exclusive jurisdiction and venue of
+the state and federal courts located in Travis County, Texas.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
+first written above.
+
+NOVABUILD INC.                          DATAVIZ CONSULTING LLC
+
+By: _________________________           By: _________________________
+Name: Kevin O'Brien                     Name: Amara Johnson
+Title: Chief Operating Officer          Title: Principal Consultant
+Date: April 5, 2024                     Date: April 5, 2024

@@ -1,0 +1,145 @@
+CONSULTING AGREEMENT
+
+This Consulting Agreement ("Agreement") is entered into as of March 1, 2024
+("Effective Date") by and between:
+
+BrightPath Advisory Group LLC, a Texas limited liability company with offices at
+500 McKinney Avenue, Suite 1200, Dallas, TX 75201 ("Consultant"), and
+
+Orion Manufacturing Corp., an Ohio corporation with offices at
+1000 Industrial Parkway, Cleveland, OH 44101 ("Client").
+
+1. SERVICES
+
+1.1 Scope. Consultant shall provide management consulting, operational efficiency
+analysis, and strategic planning services ("Services") as described in statements
+of work executed hereunder.
+
+1.2 Personnel. Consultant shall assign qualified personnel to perform the Services.
+Consultant may substitute personnel provided that replacement personnel have
+comparable qualifications.
+
+1.3 Cooperation. Client shall provide Consultant with reasonable access to its
+facilities, systems, and personnel as necessary to perform the Services.
+
+2. TERM
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and continue
+for a period of two (2) years unless earlier terminated in accordance with
+Section 9.
+
+2.2 Renewal. This Agreement shall automatically renew for successive one-year
+periods unless either party provides written notice of non-renewal at least
+forty-five (45) days prior to the end of the then-current term.
+
+3. FEES AND PAYMENT
+
+3.1 Consulting Fees. Client shall pay Consultant at the rate of Two Hundred and
+Fifty Dollars ($250) per hour for Services rendered.
+
+3.2 Expenses. Client shall reimburse Consultant for all pre-approved out-of-pocket
+expenses incurred in connection with the Services.
+
+3.3 Invoicing. Consultant shall invoice Client monthly. Payment is due within
+twenty-one (21) days of receipt of invoice.
+
+3.4 Late Payment. Overdue amounts shall bear interest at two percent (2%) per month.
+
+4. CONFIDENTIALITY
+
+4.1 Obligations. Each party agrees to maintain the confidentiality of the other
+party's Confidential Information and not to disclose it to any third party without
+prior written consent.
+
+4.2 Duration. Confidentiality obligations under this Agreement shall survive
+termination for a period of four (4) years from the date of disclosure.
+
+4.3 Exceptions. Confidentiality obligations do not apply to information that is
+publicly available, independently developed, or required to be disclosed by law.
+
+5. INTELLECTUAL PROPERTY
+
+5.1 Work Product. All deliverables created specifically for Client under this
+Agreement shall be owned by Client upon full payment of applicable fees.
+
+5.2 Consultant Tools. Consultant retains ownership of all pre-existing methodologies,
+frameworks, tools, and templates used in performing the Services.
+
+5.3 License. Consultant grants Client a non-exclusive, perpetual license to use
+Consultant's pre-existing tools embedded in the deliverables.
+
+6. INDEPENDENT CONTRACTOR
+
+6.1 Status. Consultant is an independent contractor and not an employee of Client.
+Nothing in this Agreement creates an employment, partnership, or joint venture
+relationship.
+
+6.2 Taxes. Consultant is solely responsible for all taxes, insurance, and benefits
+arising from compensation received under this Agreement.
+
+7. NON-SOLICITATION
+
+7.1 Client Personnel. During the term and for a period of eighteen (18) months
+following termination, Consultant shall not solicit or hire any employee of Client
+who was involved in the Services.
+
+7.2 Consultant Personnel. During the term and for eighteen (18) months following
+termination, Client shall not solicit or hire any Consultant personnel who
+performed Services under this Agreement.
+
+8. LIMITATION OF LIABILITY
+
+8.1 Cap. EACH PARTY'S AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS
+AGREEMENT SHALL NOT EXCEED THE TOTAL FEES PAID BY CLIENT TO CONSULTANT IN THE
+SIX (6) MONTHS PRECEDING THE CLAIM, BUT IN NO EVENT MORE THAN ONE HUNDRED AND
+FIFTY THOUSAND DOLLARS ($150,000).
+
+8.2 Exclusion. IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR INDIRECT, INCIDENTAL,
+CONSEQUENTIAL, SPECIAL, OR PUNITIVE DAMAGES, EVEN IF ADVISED OF THE POSSIBILITY
+OF SUCH DAMAGES.
+
+9. TERMINATION
+
+9.1 Termination for Convenience. Either party may terminate this Agreement upon
+thirty (30) days prior written notice to the other party.
+
+9.2 Termination for Cause. Either party may terminate immediately upon written
+notice if the other party materially breaches this Agreement and fails to cure
+such breach within fifteen (15) days of written notice of the breach.
+
+9.3 Effect of Termination. Upon termination, Client shall pay for all Services
+rendered through the termination date. Consultant shall return all Client
+Confidential Information within ten (10) days of termination.
+
+10. INDEMNIFICATION
+
+10.1 By Consultant. Consultant shall indemnify and hold harmless Client from any
+third-party claims arising from Consultant's gross negligence or wilful misconduct
+in performing the Services.
+
+10.2 By Client. Client shall indemnify and hold harmless Consultant from any
+third-party claims arising from Client's use of the deliverables in violation of
+applicable law.
+
+11. GOVERNING LAW
+
+This Agreement shall be governed by and construed in accordance with the laws of
+the State of Texas, without regard to its conflict of laws provisions. Any dispute
+shall be resolved by binding arbitration in Dallas, Texas under the rules of the
+American Arbitration Association.
+
+12. ENTIRE AGREEMENT
+
+This Agreement constitutes the entire agreement between the parties with respect
+to the subject matter hereof and supersedes all prior negotiations, representations,
+and agreements.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first
+written above.
+
+BRIGHTPATH ADVISORY GROUP LLC          ORION MANUFACTURING CORP.
+
+By: _________________________          By: _________________________
+Name: Sandra Okafor                    Name: Robert Hensley
+Title: Managing Partner                Title: Chief Operating Officer
+Date: March 1, 2024                    Date: March 1, 2024

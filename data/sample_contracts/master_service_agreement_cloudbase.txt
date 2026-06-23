@@ -1,0 +1,112 @@
+MASTER SERVICE AGREEMENT
+
+This Master Service Agreement ("Agreement") is entered into as of February 10, 2024
+("Effective Date") by and between:
+
+CloudBase Technologies Inc., a New York corporation with offices at 1 World Trade
+Center, Suite 8500, New York, NY 10007 ("Service Provider"), and
+
+Meridian Financial Group LLC, a Delaware limited liability company with offices at
+350 Fifth Avenue, New York, NY 10118 ("Client").
+
+1. SERVICES
+
+1.1 Scope. Service Provider shall provide cloud infrastructure, managed hosting,
+and DevOps consulting services ("Services") as set out in one or more Statements
+of Work ("SOW") executed hereunder.
+
+1.2 Statements of Work. Each SOW shall describe the specific Services, deliverables,
+timelines, and fees, and shall be incorporated herein by reference.
+
+2. TERM
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and shall
+continue for an initial period of one (1) year ("Initial Term").
+
+2.2 Renewal. Upon expiration of the Initial Term and each Renewal Term thereafter,
+this Agreement shall automatically renew for successive one-year periods unless
+either party provides written notice of non-renewal at least ninety (90) days
+prior to the end of the then-current term ("Renewal Term").
+
+3. FEES AND PAYMENT
+
+3.1 Fees. Client shall pay Service Provider the fees specified in each SOW.
+
+3.2 Payment Terms. Invoices are due within thirty (30) days of receipt. Overdue
+amounts bear interest at 1.5% per month.
+
+3.3 Taxes. Fees are exclusive of applicable taxes, which Client shall bear.
+
+4. CONFIDENTIALITY
+
+Each party agrees to hold the other party's Confidential Information in strict
+confidence and not to disclose it to any third party. These obligations shall
+survive termination for a period of three (3) years.
+
+5. INTELLECTUAL PROPERTY
+
+5.1 Client Data. Client retains all rights in data it provides to Service Provider.
+
+5.2 Service Provider IP. Service Provider retains all rights in its pre-existing
+technology, tools, and methodologies.
+
+5.3 Custom Deliverables. Ownership of custom-developed deliverables shall be
+specified in the applicable SOW.
+
+6. LIMITATION OF LIABILITY
+
+6.1 Cap. EACH PARTY'S AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS
+AGREEMENT SHALL NOT EXCEED THE GREATER OF (A) FIVE HUNDRED THOUSAND DOLLARS
+($500,000) OR (B) THE TOTAL FEES PAID OR PAYABLE BY CLIENT IN THE TWELVE (12)
+MONTHS PRECEDING THE CLAIM.
+
+6.2 Exclusion of Consequential Damages. IN NO EVENT SHALL EITHER PARTY BE LIABLE
+FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES,
+INCLUDING LOSS OF PROFITS, REVENUE, OR DATA, EVEN IF ADVISED OF THE POSSIBILITY
+OF SUCH DAMAGES.
+
+7. INDEMNIFICATION
+
+7.1 By Service Provider. Service Provider shall indemnify, defend, and hold harmless
+Client from any third-party claims arising from Service Provider's gross negligence,
+wilful misconduct, or infringement of third-party intellectual property rights.
+
+7.2 By Client. Client shall indemnify, defend, and hold harmless Service Provider
+from any third-party claims arising from Client's data, Client's breach of this
+Agreement, or Client's violation of applicable law.
+
+8. TERMINATION
+
+8.1 Termination for Convenience. Either party may terminate this Agreement or any
+SOW for any reason upon ninety (90) days prior written notice to the other party.
+
+8.2 Termination for Cause. Either party may terminate immediately upon written notice
+if the other party materially breaches this Agreement and fails to cure such breach
+within thirty (30) days of written notice.
+
+8.3 Effect of Termination. Upon termination, Client shall pay all fees for Services
+rendered through the termination date. Service Provider shall return or destroy all
+Client data within thirty (30) days.
+
+9. GOVERNING LAW AND DISPUTE RESOLUTION
+
+This Agreement shall be governed by the laws of the State of New York. Any dispute
+shall be resolved by binding arbitration administered by the American Arbitration
+Association in New York City, New York, except that either party may seek injunctive
+relief in court without waiving the right to arbitration.
+
+10. FORCE MAJEURE
+
+Neither party shall be liable for delays caused by circumstances beyond its
+reasonable control, including natural disasters, war, government actions, or
+internet outages.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
+first written above.
+
+CLOUDBASE TECHNOLOGIES INC.           MERIDIAN FINANCIAL GROUP LLC
+
+By: _________________________          By: _________________________
+Name: Marcus Webb                      Name: Priya Sharma
+Title: Chief Revenue Officer           Title: Chief Technology Officer
+Date: February 10, 2024               Date: February 10, 2024

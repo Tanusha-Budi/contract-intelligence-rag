@@ -1,0 +1,115 @@
+RESELLER AGREEMENT
+
+This Reseller Agreement ("Agreement") is entered into as of August 1, 2024
+("Effective Date") by and between:
+
+Momentum Software Solutions Ltd., an Illinois corporation with offices at
+233 South Wacker Drive, Suite 4500, Chicago, IL 60606 ("Supplier"), and
+
+Pacific Rim Distribution Co., a Washington corporation with offices at
+1201 Third Avenue, Suite 2800, Seattle, WA 98101 ("Reseller").
+
+1. APPOINTMENT
+
+1.1 Non-Exclusive Appointment. Supplier hereby appoints Reseller as a non-exclusive
+authorized reseller of Supplier's software products ("Products") in the United
+States and Canada ("Territory").
+
+1.2 No Sub-Resellers. Reseller shall not appoint sub-resellers without Supplier's
+prior written consent.
+
+2. TERM
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and continue
+for a period of two (2) years ("Initial Term").
+
+2.2 Renewal. This Agreement shall automatically renew for successive one-year
+periods unless either party provides written notice of non-renewal at least
+sixty (60) days prior to the end of the then-current term.
+
+3. PRICING AND DISCOUNTS
+
+3.1 Reseller Discount. Reseller shall purchase Products at a discount of thirty
+percent (30%) off the then-current suggested retail price list.
+
+3.2 Price Changes. Supplier may change its price list upon sixty (60) days prior
+written notice to Reseller.
+
+3.3 Payment Terms. Reseller shall pay invoices within thirty (30) days of receipt.
+Overdue amounts bear interest at one and a half percent (1.5%) per month.
+
+4. SALES TARGETS
+
+4.1 Minimum Purchase. Reseller shall purchase a minimum of Five Hundred Thousand
+Dollars ($500,000) in Products annually to maintain its authorized reseller status.
+
+4.2 Failure to Meet Targets. Failure to meet annual minimum purchases may result
+in Supplier converting Reseller's appointment to non-preferred status or
+terminating this Agreement upon thirty (30) days notice.
+
+5. INTELLECTUAL PROPERTY
+
+5.1 License to Resell. Supplier grants Reseller a limited, non-exclusive license
+to market, promote, and resell the Products in the Territory during the term.
+
+5.2 Trademarks. Reseller may use Supplier's trademarks solely to market the
+Products in accordance with Supplier's brand guidelines.
+
+5.3 No Modification. Reseller shall not modify, decompile, or reverse engineer
+the Products.
+
+6. CONFIDENTIALITY
+
+6.1 Obligations. Each party agrees to maintain confidentiality of the other
+party's pricing, roadmaps, customer lists, and business strategies.
+
+6.2 Duration. Confidentiality obligations shall survive termination of this
+Agreement for two (2) years.
+
+7. LIMITATION OF LIABILITY
+
+7.1 Cap. SUPPLIER'S AGGREGATE LIABILITY TO RESELLER ARISING OUT OF OR RELATED
+TO THIS AGREEMENT SHALL NOT EXCEED THE TOTAL AMOUNTS PAID BY RESELLER TO
+SUPPLIER IN THE THREE (3) MONTHS PRECEDING THE CLAIM, BUT IN NO EVENT MORE
+THAN SEVENTY-FIVE THOUSAND DOLLARS ($75,000).
+
+7.2 Exclusion. IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR LOSS OF PROFITS,
+LOSS OF CUSTOMERS, OR ANY INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES.
+
+8. INDEMNIFICATION
+
+8.1 By Supplier. Supplier shall indemnify Reseller from third-party claims
+alleging that the Products, as delivered, infringe any intellectual property right.
+
+8.2 By Reseller. Reseller shall indemnify Supplier from third-party claims
+arising from Reseller's representations or warranties made to customers that
+exceed those provided by Supplier.
+
+9. TERMINATION
+
+9.1 Termination for Convenience. Either party may terminate this Agreement upon
+thirty (30) days prior written notice to the other party.
+
+9.2 Termination for Cause. Either party may terminate immediately upon written
+notice if the other party materially breaches this Agreement and fails to cure
+such breach within ten (10) days of written notice.
+
+9.3 Effect of Termination. Upon termination, Reseller shall immediately cease
+marketing and selling the Products and return or destroy all Supplier Confidential
+Information within five (5) days.
+
+10. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the State of Illinois. Any
+disputes shall be resolved by binding arbitration in Chicago, Illinois under the
+Commercial Arbitration Rules of the American Arbitration Association.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first
+written above.
+
+MOMENTUM SOFTWARE SOLUTIONS LTD.      PACIFIC RIM DISTRIBUTION CO.
+
+By: _________________________          By: _________________________
+Name: Kevin Adeyemi                    Name: Linda Nakamura
+Title: Vice President, Sales           Title: Chief Executive Officer
+Date: August 1, 2024                   Date: August 1, 2024

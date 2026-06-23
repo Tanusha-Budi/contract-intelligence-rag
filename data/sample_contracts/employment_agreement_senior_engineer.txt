@@ -1,0 +1,105 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement ("Agreement") is entered into as of March 1, 2024
+("Effective Date") by and between:
+
+Apex Technologies Corporation, a California corporation ("Company"), and
+Jordan Rivera ("Employee").
+
+1. POSITION AND DUTIES
+
+The Company hereby employs Employee as Senior Software Engineer. Employee shall
+report to the Vice President of Engineering and shall perform such duties as are
+customarily associated with such position, including designing, developing, and
+maintaining software systems.
+
+2. TERM OF EMPLOYMENT
+
+This Agreement shall commence on March 1, 2024. Employment is at-will; either
+party may terminate this Agreement as provided in Section 8.
+
+3. COMPENSATION
+
+3.1 Base Salary. The Company shall pay Employee a base salary of One Hundred
+Sixty Thousand Dollars ($160,000) per year, payable bi-weekly.
+
+3.2 Annual Bonus. Employee shall be eligible for an annual performance bonus of
+up to twenty percent (20%) of base salary, subject to achievement of mutually
+agreed performance goals.
+
+3.3 Equity. Employee shall receive stock options to purchase 10,000 shares of
+Company common stock, vesting over four (4) years with a one-year cliff.
+
+4. BENEFITS
+
+Employee shall be entitled to:
+(a) Health, dental, and vision insurance as provided to similarly situated employees;
+(b) Twenty (20) days of paid time off per calendar year;
+(c) Participation in the Company's 401(k) plan with a 4% employer match.
+
+5. CONFIDENTIALITY
+
+5.1 Obligation. Employee agrees to hold all Confidential Information of the Company
+in strict confidence both during and after employment. "Confidential Information"
+includes trade secrets, technical data, business plans, customer lists, financial
+information, and other proprietary information.
+
+5.2 Duration. Employee's confidentiality obligations shall continue indefinitely
+following the termination of employment for information constituting trade secrets
+under applicable law, and for a period of three (3) years post-termination for
+all other Confidential Information.
+
+6. NON-COMPETE
+
+6.1 Restriction. During employment and for a period of twelve (12) months following
+the termination of employment for any reason ("Restricted Period"), Employee shall
+not, directly or indirectly, engage in, own, manage, operate, or be employed by any
+business that directly competes with the Company's primary products or services
+within a fifty (50) mile radius of any Company office where Employee worked.
+
+6.2 Non-Solicitation. During the Restricted Period, Employee shall not solicit,
+induce, or attempt to hire any employee of the Company.
+
+7. INTELLECTUAL PROPERTY
+
+All inventions, developments, and works of authorship created by Employee during
+the course of employment that relate to the Company's business shall be the sole
+and exclusive property of the Company. Employee hereby assigns all rights therein
+to the Company.
+
+8. TERMINATION
+
+8.1 By Employee. Employee may terminate this Agreement by providing sixty (60) days
+prior written notice to the Company.
+
+8.2 By Company Without Cause. The Company may terminate this Agreement without cause
+by providing thirty (30) days prior written notice, or pay in lieu thereof.
+
+8.3 By Company For Cause. The Company may terminate this Agreement immediately for
+cause, including but not limited to gross misconduct, material breach of this
+Agreement, or conviction of a felony.
+
+8.4 Severance. Upon termination without cause, Employee shall receive severance
+equal to three (3) months of base salary, conditioned upon execution of a mutual
+release of claims.
+
+9. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the State of California. The parties
+consent to the exclusive jurisdiction of the state and federal courts located in
+San Francisco County, California.
+
+10. DISPUTE RESOLUTION
+
+Any dispute arising out of this Agreement shall first be submitted to mediation
+before either party may initiate litigation.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
+first written above.
+
+APEX TECHNOLOGIES CORPORATION          EMPLOYEE
+
+By: _________________________          _________________________
+Name: Diana Chen                       Jordan Rivera
+Title: Chief People Officer
+Date: March 1, 2024                    Date: March 1, 2024

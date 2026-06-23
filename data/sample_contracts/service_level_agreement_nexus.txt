@@ -1,0 +1,119 @@
+SERVICE LEVEL AGREEMENT
+
+This Service Level Agreement ("Agreement") is entered into as of May 20, 2024
+("Effective Date") by and between:
+
+Nexus Infrastructure Partners LLC, a Massachusetts limited liability company with
+its principal place of business at 101 Federal Street, Boston, MA 02110
+("Provider"), and
+
+Brightfield Analytics Corp., a Connecticut corporation with its principal place
+of business at 300 First Stamford Place, Stamford, CT 06902 ("Customer").
+
+1. SERVICES AND SERVICE LEVELS
+
+1.1 Services. Provider shall deliver managed network infrastructure and data centre
+colocation services ("Services") as described in Schedule A attached hereto.
+
+1.2 Uptime Commitment. Provider guarantees ninety-nine point nine percent (99.9%)
+monthly uptime for all covered infrastructure ("Uptime SLA").
+
+1.3 SLA Credits. If Provider fails to meet the Uptime SLA in any calendar month,
+Customer shall receive service credits calculated as follows:
+- 99.0% – 99.89% uptime: 10% credit on monthly fee
+- 95.0% – 98.99% uptime: 25% credit on monthly fee
+- Below 95.0% uptime: 50% credit on monthly fee
+
+Credits are Customer's sole and exclusive remedy for SLA failures.
+
+2. TERM AND RENEWAL
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and continue
+for two (2) years, expiring on May 19, 2026 ("Initial Term").
+
+2.2 Renewal. This Agreement shall automatically renew for successive one-year periods
+unless either party provides written notice of non-renewal at least one hundred
+twenty (120) days prior to the end of the then-current term.
+
+3. FEES
+
+3.1 Monthly Fee. Customer shall pay Provider a monthly service fee of Thirty Thousand
+Dollars ($30,000), payable in advance on the first day of each month.
+
+3.2 Price Adjustment. Provider may adjust fees at the start of any Renewal Term upon
+ninety (90) days' prior written notice, but increases shall not exceed eight percent
+(8%) per renewal year.
+
+4. CONFIDENTIALITY
+
+Both parties agree to maintain the confidentiality of the other party's Confidential
+Information. These obligations shall survive for a period of four (4) years following
+the expiration or termination of this Agreement.
+
+5. LIMITATION OF LIABILITY
+
+5.1 Cap. PROVIDER'S AGGREGATE LIABILITY TO CUSTOMER ARISING OUT OF OR RELATED TO
+THIS AGREEMENT SHALL NOT EXCEED TWO HUNDRED FIFTY THOUSAND DOLLARS ($250,000) IN
+ANY TWELVE (12) MONTH PERIOD.
+
+5.2 Mutual Cap. EACH PARTY'S TOTAL LIABILITY SHALL BE LIMITED TO THE AMOUNTS
+SPECIFIED ABOVE, REGARDLESS OF THE FORM OF ACTION.
+
+5.3 Consequential Damages. NEITHER PARTY SHALL BE LIABLE FOR INDIRECT, INCIDENTAL,
+SPECIAL, PUNITIVE, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS OR LOST DATA.
+
+6. INDEMNIFICATION
+
+6.1 By Provider. Provider shall indemnify and hold harmless Customer from third-party
+claims arising from Provider's wilful misconduct or gross negligence in connection
+with the Services.
+
+6.2 By Customer. Customer shall indemnify and hold harmless Provider from third-party
+claims arising from Customer's use of the Services in violation of applicable law
+or this Agreement.
+
+6.3 Process. The indemnified party must: (a) promptly notify the indemnifying party
+of the claim; (b) give the indemnifying party sole control of the defence; and
+(c) provide reasonable cooperation at the indemnifying party's expense.
+
+7. TERMINATION
+
+7.1 Termination for Convenience. Either party may terminate this Agreement for any
+reason upon sixty (60) days prior written notice to the other party.
+
+7.2 Termination for Cause. Either party may terminate immediately upon written notice
+if the other party: (a) materially breaches this Agreement and fails to cure within
+thirty (30) days of notice; (b) becomes insolvent; or (c) makes an assignment for
+the benefit of creditors.
+
+7.3 Early Termination Fee. If Customer terminates for convenience during the Initial
+Term, Customer shall pay an early termination fee equal to three (3) months of the
+then-current monthly fee.
+
+8. DISASTER RECOVERY
+
+Provider shall maintain a disaster recovery plan providing recovery time objective
+(RTO) of four (4) hours and recovery point objective (RPO) of one (1) hour for
+Customer's critical systems.
+
+9. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the Commonwealth of Massachusetts.
+The parties consent to the exclusive jurisdiction of the state and federal courts
+located in Suffolk County, Massachusetts.
+
+10. NOTICES
+
+All notices under this Agreement shall be in writing and delivered by certified mail,
+overnight courier, or email with confirmation of receipt to the addresses set forth
+on the signature page.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
+first written above.
+
+NEXUS INFRASTRUCTURE PARTNERS LLC      BRIGHTFIELD ANALYTICS CORP.
+
+By: _________________________           By: _________________________
+Name: Thomas Nguyen                     Name: Fatima Al-Hassan
+Title: Chief Executive Officer          Title: VP of Operations
+Date: May 20, 2024                      Date: May 20, 2024

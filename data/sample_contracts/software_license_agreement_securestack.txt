@@ -1,0 +1,115 @@
+SOFTWARE LICENSE AGREEMENT
+
+This Software License Agreement ("Agreement") is entered into as of January 1, 2024
+("Effective Date") by and between:
+
+SecureStack Inc., a Washington corporation with its principal place of business at
+1700 Seventh Avenue, Suite 2100, Seattle, WA 98101 ("Licensor"), and
+
+Pinnacle Retail Group Inc., a Florida corporation with its principal place of
+business at 2500 Biscayne Blvd, Miami, FL 33137 ("Licensee").
+
+1. GRANT OF LICENSE
+
+1.1 License. Subject to the terms of this Agreement and payment of applicable fees,
+Licensor grants Licensee a non-exclusive, non-transferable, limited license to
+use the SecureStack Enterprise Security Platform software ("Software") solely for
+Licensee's internal business operations.
+
+1.2 Restrictions. Licensee shall not: (a) sublicense, sell, resell, or transfer
+the Software; (b) modify, translate, or create derivative works; (c) reverse
+engineer or decompile the Software; (d) use the Software for third-party training
+or commercial hosting services.
+
+2. TERM AND RENEWAL
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and continue
+for one (1) year ("Initial Term"), expiring on December 31, 2024.
+
+2.2 Renewal. This Agreement shall automatically renew for successive one-year periods
+unless either party provides written notice of non-renewal at least sixty (60) days
+prior to the end of the then-current term. Upon renewal, fees may be adjusted by
+up to five percent (5%) with sixty (60) days' advance notice.
+
+3. FEES
+
+3.1 License Fee. Licensee shall pay an annual license fee of Seventy-Five Thousand
+Dollars ($75,000), invoiced annually in advance.
+
+3.2 Support and Maintenance. Included in the license fee is standard support and
+maintenance, providing access to software updates, patches, and email support
+during business hours.
+
+4. OWNERSHIP AND INTELLECTUAL PROPERTY
+
+The Software and all related documentation are and shall remain the exclusive
+property of Licensor. This Agreement grants no ownership rights to Licensee.
+All rights not expressly granted herein are reserved by Licensor.
+
+5. CONFIDENTIALITY
+
+Each party agrees to protect the other's Confidential Information with the same
+degree of care it uses for its own confidential information, but no less than
+reasonable care. These obligations shall survive termination for two (2) years.
+
+6. WARRANTIES AND DISCLAIMERS
+
+6.1 Limited Warranty. Licensor warrants that the Software will perform materially
+in accordance with its documentation for ninety (90) days from the Effective Date.
+
+6.2 Disclaimer. EXCEPT AS EXPRESSLY SET FORTH HEREIN, THE SOFTWARE IS PROVIDED
+"AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+7. LIMITATION OF LIABILITY
+
+7.1 Cap. LICENSOR'S AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT
+SHALL NOT EXCEED ONE HUNDRED THOUSAND DOLLARS ($100,000).
+
+7.2 Exclusion. IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
+CONSEQUENTIAL, SPECIAL, OR PUNITIVE DAMAGES, REGARDLESS OF THE THEORY OF LIABILITY
+AND EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+8. INDEMNIFICATION
+
+8.1 By Licensor. Licensor shall indemnify, defend, and hold harmless Licensee from
+any third-party claim alleging that the Software, as delivered, infringes any U.S.
+patent, copyright, trademark, or trade secret, provided Licensee promptly notifies
+Licensor of the claim and cooperates in the defence.
+
+8.2 By Licensee. Licensee shall indemnify, defend, and hold harmless Licensor from
+any claim arising from Licensee's use of the Software in violation of this Agreement
+or applicable law.
+
+9. TERMINATION
+
+9.1 Termination for Cause. Either party may terminate this Agreement upon thirty (30)
+days written notice if the other party materially breaches this Agreement and fails
+to cure such breach within the notice period.
+
+9.2 Termination for Non-Payment. Licensor may suspend or terminate access if Licensee
+fails to pay any amount due within fifteen (15) days of its due date.
+
+9.3 Effect of Termination. Upon termination, Licensee's license to use the Software
+immediately ceases. Licensee shall uninstall and delete all copies of the Software
+and certify such deletion in writing within ten (10) days.
+
+10. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the State of Washington, excluding
+its conflict of laws rules. Any legal action shall be brought exclusively in the
+state or federal courts located in King County, Washington.
+
+11. ENTIRE AGREEMENT
+
+This Agreement constitutes the entire agreement between the parties regarding the
+Software and supersedes all prior agreements, representations, and discussions.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
+first written above.
+
+SECURESTACK INC.                        PINNACLE RETAIL GROUP INC.
+
+By: _________________________           By: _________________________
+Name: Lena Hoffman                      Name: Carlos Mendez
+Title: VP of Sales                      Title: Chief Information Officer
+Date: January 1, 2024                   Date: January 1, 2024

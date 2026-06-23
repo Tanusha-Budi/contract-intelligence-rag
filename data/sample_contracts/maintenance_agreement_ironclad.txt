@@ -1,0 +1,135 @@
+MAINTENANCE AND SUPPORT AGREEMENT
+
+This Maintenance and Support Agreement ("Agreement") is entered into as of
+April 15, 2024 ("Effective Date") by and between:
+
+IronClad Systems Inc., a Texas corporation with its principal place of business
+at 1200 Tech Boulevard, Austin, TX 78701 ("Provider"), and
+
+TowerNet Communications LLC, a Nevada limited liability company with its
+principal place of business at 3500 Desert Road, Las Vegas, NV 89101 ("Client").
+
+RECITALS
+
+Provider desires to provide maintenance and support services for Client's
+network infrastructure, and Client desires to engage Provider for such services
+on the terms and conditions set forth herein.
+
+1. SERVICES
+
+1.1 Maintenance Services. Provider shall provide the following maintenance
+services ("Services"):
+(a) Preventive maintenance on a quarterly basis;
+(b) Emergency on-site support within four (4) hours of request;
+(c) Remote monitoring and diagnostics twenty-four (24) hours per day,
+    seven (7) days per week;
+(d) Software updates and patches as released by equipment manufacturers;
+(e) Annual system performance review and optimization.
+
+1.2 Covered Equipment. Services apply to the equipment listed in Exhibit A
+("Covered Equipment"). Client may add equipment upon thirty (30) days written
+notice and payment of applicable additional fees.
+
+2. TERM
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and
+continue for a period of three (3) years ("Initial Term").
+
+2.2 Renewal. This Agreement shall automatically renew for successive one (1)
+year terms unless either party provides written notice of non-renewal at least
+forty-five (45) days prior to the end of the then-current term.
+
+3. FEES AND PAYMENT
+
+3.1 Annual Fee. Client shall pay Provider an annual maintenance fee of $180,000
+payable quarterly in advance in equal installments of $45,000.
+
+3.2 Additional Services. Services outside the scope of this Agreement shall be
+billed at Provider's then-current hourly rates, provided in writing in advance.
+
+3.3 Fee Increases. Provider may increase fees by no more than five percent (5%)
+annually upon sixty (60) days written notice.
+
+4. RESPONSE TIMES AND SERVICE LEVELS
+
+4.1 Critical Failures. Provider shall respond to critical system failures within
+two (2) hours and resolve or provide a workaround within eight (8) hours.
+
+4.2 Non-Critical Issues. Provider shall respond to non-critical issues within
+one (1) business day and resolve within five (5) business days.
+
+4.3 Service Credits. If Provider fails to meet response time commitments, Client
+shall receive a service credit equal to 5% of the monthly fee for each incident.
+
+5. CLIENT OBLIGATIONS
+
+5.1 Access. Client shall provide Provider with reasonable access to the Covered
+Equipment and facilities necessary to perform Services.
+
+5.2 Cooperation. Client shall designate a technical contact and cooperate with
+Provider's reasonable requests for information.
+
+5.3 Unauthorized Modifications. Client shall not modify Covered Equipment
+without prior written approval from Provider.
+
+6. CONFIDENTIALITY
+
+6.1 Each party agrees to maintain the confidentiality of the other party's
+Confidential Information and not disclose it to any third party. These
+obligations survive termination for four (4) years.
+
+7. INDEMNIFICATION
+
+7.1 Provider Indemnification. Provider shall indemnify Client from third-party
+claims arising from Provider's negligence or willful misconduct in performing
+the Services.
+
+7.2 Client Indemnification. Client shall indemnify Provider from third-party
+claims arising from Client's misuse of the Covered Equipment.
+
+8. LIMITATION OF LIABILITY
+
+8.1 Liability Cap. Provider's aggregate liability shall not exceed the total
+fees paid by Client in the six (6) months preceding the claim, or $90,000,
+whichever is less.
+
+8.2 Exclusions. Neither party shall be liable for indirect, incidental, or
+consequential damages including lost revenue or data loss.
+
+9. TERMINATION
+
+9.1 Termination for Convenience. Client may terminate this Agreement upon sixty
+(60) days prior written notice. Provider may terminate upon ninety (90) days
+prior written notice.
+
+9.2 Termination for Cause. Either party may terminate immediately upon written
+notice if the other party materially breaches and fails to cure within twenty
+(20) days of written notice.
+
+9.3 Termination Fee. If Client terminates for convenience prior to the end of
+the Initial Term, Client shall pay a termination fee equal to three (3) months
+of the then-current quarterly fee.
+
+10. GOVERNING LAW
+
+10.1 This Agreement shall be governed by the laws of the State of Texas, without
+regard to conflict of laws principles. Disputes shall be resolved in Travis
+County, Texas.
+
+11. GENERAL PROVISIONS
+
+11.1 Entire Agreement. This Agreement constitutes the entire agreement between
+the parties regarding maintenance and support services.
+
+11.2 Amendment. Any amendment must be in writing signed by authorized
+representatives of both parties.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective
+Date.
+
+IRONCLAD SYSTEMS INC.             TOWERNET COMMUNICATIONS LLC
+
+By: ___________________________   By: ___________________________
+Name: Marcus Williams             Name: Diana Reyes
+Title: President                  Title: Chief Operating Officer
+Date: April 15, 2024              Date: April 15, 2024

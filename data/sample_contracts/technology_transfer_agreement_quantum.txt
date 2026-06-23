@@ -1,0 +1,144 @@
+TECHNOLOGY TRANSFER AGREEMENT
+
+This Technology Transfer Agreement ("Agreement") is entered into as of May 1,
+2024 ("Effective Date") by and between:
+
+Quantum Labs Inc., a Massachusetts corporation with its principal place of
+business at 100 Innovation Way, Cambridge, MA 02139 ("Transferor"), and
+
+BioSync Therapeutics Corp., a New Jersey corporation with its principal place of
+business at 500 Pharma Drive, Princeton, NJ 08540 ("Transferee").
+
+RECITALS
+
+Transferor has developed certain proprietary technology relating to molecular
+diagnostic imaging software. Transferee desires to obtain a license to use and
+commercialize such technology in the field of therapeutic applications.
+
+1. DEFINITIONS
+
+1.1 "Licensed Technology" means Transferor's proprietary molecular imaging
+algorithms, software, documentation, and know-how described in Exhibit A.
+
+1.2 "Licensed Field" means the research, development, and commercialization of
+therapeutic drug delivery monitoring applications.
+
+1.3 "Net Sales" means gross revenues from sales of Licensed Products less
+returns, discounts, and taxes.
+
+2. LICENSE GRANT
+
+2.1 License. Transferor hereby grants Transferee an exclusive, royalty-bearing
+license to use the Licensed Technology solely within the Licensed Field and
+within the Territory of North America.
+
+2.2 Sublicensing. Transferee may sublicense the Licensed Technology only with
+prior written consent of Transferor, which shall not be unreasonably withheld.
+
+2.3 Retained Rights. Transferor retains all rights to use the Licensed
+Technology outside the Licensed Field and for internal research purposes.
+
+3. TERM
+
+3.1 Initial Term. This Agreement shall commence on the Effective Date and
+continue for a period of ten (10) years ("Initial Term").
+
+3.2 Renewal. This Agreement shall automatically renew for successive two (2)
+year terms unless either party provides written notice of non-renewal at least
+one hundred twenty (120) days prior to the end of the then-current term.
+
+4. FINANCIAL TERMS
+
+4.1 Upfront Fee. Transferee shall pay Transferor a non-refundable upfront
+license fee of $2,000,000 within thirty (30) days of the Effective Date.
+
+4.2 Royalties. Transferee shall pay Transferor a running royalty of five percent
+(5%) of Net Sales of Licensed Products, payable quarterly.
+
+4.3 Minimum Royalties. Transferee shall pay minimum annual royalties of $200,000
+commencing in year three (3) of this Agreement.
+
+4.4 Milestone Payments. Transferee shall pay the following milestone payments:
+(a) $500,000 upon first regulatory filing;
+(b) $1,000,000 upon first regulatory approval;
+(c) $2,500,000 upon first commercial sale.
+
+5. INTELLECTUAL PROPERTY
+
+5.1 Ownership. Transferor retains ownership of the Licensed Technology.
+Transferee owns all improvements made solely by Transferee.
+
+5.2 Joint Improvements. Any improvements jointly developed by both parties shall
+be jointly owned, with each party having the right to exploit such improvements
+without accounting to the other.
+
+5.3 Patent Prosecution. Transferor shall maintain existing patents at its own
+expense. Transferee may request additional patent prosecution at Transferee's
+expense.
+
+6. CONFIDENTIALITY
+
+6.1 Confidential Information. Each party shall maintain strict confidentiality
+of the other party's Confidential Information. Obligations survive termination
+for seven (7) years.
+
+7. REPRESENTATIONS AND WARRANTIES
+
+7.1 Transferor Warranties. Transferor represents that it has full right to grant
+the license and that the Licensed Technology does not infringe third-party rights
+to Transferor's knowledge.
+
+7.2 Disclaimer. EXCEPT AS EXPRESSLY SET FORTH, THE LICENSED TECHNOLOGY IS
+PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.
+
+8. INDEMNIFICATION
+
+8.1 Transferor Indemnification. Transferor shall indemnify Transferee from
+third-party claims of intellectual property infringement relating to the
+Licensed Technology as delivered.
+
+8.2 Transferee Indemnification. Transferee shall indemnify Transferor from
+third-party claims arising from Transferee's commercialization of Licensed
+Products.
+
+9. LIMITATION OF LIABILITY
+
+9.1 Liability Cap. Each party's aggregate liability shall not exceed $5,000,000.
+
+9.2 Exclusions. Neither party shall be liable for indirect, incidental, special,
+or consequential damages, including lost profits or data.
+
+10. TERMINATION
+
+10.1 Termination for Cause. Either party may terminate upon sixty (60) days
+written notice if the other party materially breaches and fails to cure within
+such sixty (60) day period.
+
+10.2 Termination for Non-Payment. Transferor may terminate upon thirty (30) days
+written notice if Transferee fails to pay any amount due and does not cure within
+such thirty (30) day period.
+
+10.3 Effect of Termination. Upon termination, the license grant shall cease and
+Transferee shall destroy all copies of the Licensed Technology.
+
+11. GOVERNING LAW
+
+11.1 This Agreement shall be governed by the laws of the Commonwealth of
+Massachusetts. Disputes shall be resolved in Middlesex County, Massachusetts.
+
+12. GENERAL PROVISIONS
+
+12.1 Entire Agreement. This Agreement constitutes the entire agreement between
+the parties regarding the subject matter hereof.
+
+12.2 Amendment. Amendments must be in writing signed by both parties.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective
+Date.
+
+QUANTUM LABS INC.                 BIOSYNC THERAPEUTICS CORP.
+
+By: ___________________________   By: ___________________________
+Name: Dr. Priya Sharma            Name: James O'Brien
+Title: Chief Scientific Officer   Title: Chief Executive Officer
+Date: May 1, 2024                 Date: May 1, 2024

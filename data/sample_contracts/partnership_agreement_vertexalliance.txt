@@ -1,0 +1,123 @@
+PARTNERSHIP AGREEMENT
+
+This Partnership Agreement ("Agreement") is entered into as of May 10, 2024
+("Effective Date") by and between:
+
+Vertex Capital Partners LLC, a California limited liability company with offices at
+2000 Sand Hill Road, Suite 400, Menlo Park, CA 94025 ("Vertex"), and
+
+Alliance Growth Ventures Inc., a Delaware corporation with offices at
+One Liberty Plaza, New York, NY 10006 ("Alliance").
+
+1. PURPOSE AND SCOPE
+
+1.1 Purpose. The parties agree to collaborate on identifying, evaluating, and
+co-investing in early-stage technology companies ("Portfolio Companies") in the
+enterprise software sector.
+
+1.2 Scope. The partnership covers deal sourcing, due diligence, co-investment,
+and portfolio management activities as mutually agreed in writing.
+
+2. TERM
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and remain
+in effect for a period of five (5) years ("Initial Term").
+
+2.2 Renewal. This Agreement shall automatically renew for successive two-year
+periods unless either party provides written notice of non-renewal at least
+ninety (90) days prior to the end of the then-current term.
+
+3. FINANCIAL ARRANGEMENTS
+
+3.1 Co-Investment. Each party shall contribute equally to each agreed co-investment
+unless otherwise specified in a deal-specific term sheet.
+
+3.2 Carried Interest. Net profits from Portfolio Company exits shall be distributed
+sixty percent (60%) to Vertex and forty percent (40%) to Alliance, reflecting
+Vertex's role as lead investor.
+
+3.3 Management Fees. Alliance shall pay Vertex a management fee of one percent
+(1%) annually on Alliance's invested capital in each Portfolio Company.
+
+4. CONFIDENTIALITY
+
+4.1 Obligations. Each party shall treat as strictly confidential all deal
+information, portfolio company data, investment theses, and financial models
+shared under this Agreement.
+
+4.2 Duration. Confidentiality obligations shall survive termination of this
+Agreement for a period of five (5) years from the date of disclosure.
+
+4.3 No Circumvention. Neither party shall use the other's confidential deal
+information to pursue investments in Portfolio Companies independently without
+the other party's written consent during the term and for two (2) years thereafter.
+
+5. INTELLECTUAL PROPERTY
+
+5.1 Pre-existing IP. Each party retains ownership of its pre-existing proprietary
+methodologies, models, and tools.
+
+5.2 Joint Development. Any jointly developed investment tools or frameworks shall
+be owned equally by both parties.
+
+6. GOVERNANCE
+
+6.1 Investment Committee. All co-investments exceeding Five Million Dollars
+($5,000,000) require approval of an investment committee comprising two
+representatives from each party.
+
+6.2 Deadlock. In the event of deadlock on any investment decision, the parties
+shall engage a mutually agreed independent advisor within fifteen (15) days.
+
+7. LIMITATION OF LIABILITY
+
+7.1 Cap. EACH PARTY'S AGGREGATE LIABILITY TO THE OTHER ARISING OUT OF OR RELATED
+TO THIS AGREEMENT SHALL NOT EXCEED TWO MILLION DOLLARS ($2,000,000).
+
+7.2 Exclusion. NEITHER PARTY SHALL BE LIABLE FOR LOSS OF ANTICIPATED PROFITS,
+INVESTMENT RETURNS, OR INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES.
+
+8. INDEMNIFICATION
+
+8.1 By Each Party. Each party shall indemnify and hold harmless the other from
+any third-party claims arising from its own fraud, wilful misconduct, or gross
+negligence in connection with activities under this Agreement.
+
+9. TERMINATION
+
+9.1 Termination for Convenience. Either party may terminate this Agreement upon
+ninety (90) days prior written notice to the other party.
+
+9.2 Termination for Cause. Either party may terminate immediately upon written
+notice if the other party commits fraud, material misrepresentation, or a material
+breach that is not cured within thirty (30) days of written notice.
+
+9.3 Wind-Down. Upon termination, the parties shall cooperate to manage existing
+Portfolio Company investments until they are fully exited or transferred.
+
+10. NON-COMPETE
+
+10.1 Restriction. During the term and for a period of twelve (12) months following
+termination, neither party shall independently pursue any investment opportunity
+that was first introduced to the other party under this Agreement.
+
+11. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the State of California. Any
+disputes shall be resolved by binding arbitration in San Francisco, California,
+under JAMS Comprehensive Arbitration Rules.
+
+12. ENTIRE AGREEMENT
+
+This Agreement constitutes the entire agreement between the parties with respect
+to the subject matter hereof and supersedes all prior agreements and understandings.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first
+written above.
+
+VERTEX CAPITAL PARTNERS LLC            ALLIANCE GROWTH VENTURES INC.
+
+By: _________________________          By: _________________________
+Name: Michael Chen                     Name: Diane Ostrowski
+Title: Managing Partner                Title: Chief Investment Officer
+Date: May 10, 2024                     Date: May 10, 2024

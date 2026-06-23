@@ -1,0 +1,142 @@
+SUBSCRIPTION SERVICES AGREEMENT
+
+This Subscription Services Agreement ("Agreement") is entered into as of June 1,
+2024 ("Effective Date") by and between:
+
+Streamline Analytics Inc., a Georgia corporation with its principal place of
+business at 400 Peachtree Street NE, Atlanta, GA 30308 ("Provider"), and
+
+MediaCorp Broadcasting LLC, a Tennessee limited liability company with its
+principal place of business at 600 Music Row, Nashville, TN 37203 ("Subscriber").
+
+RECITALS
+
+Provider offers a cloud-based media analytics and audience measurement platform.
+Subscriber desires to subscribe to Provider's platform for its media analytics
+needs.
+
+1. SUBSCRIPTION SERVICES
+
+1.1 Services. Provider shall make available to Subscriber the Streamline
+Analytics Platform ("Platform") on a software-as-a-service basis, including:
+(a) Real-time audience measurement dashboards;
+(b) Content performance analytics;
+(c) Competitive benchmarking tools;
+(d) API access for data integration;
+(e) Standard customer support.
+
+1.2 Users. The subscription permits up to fifty (50) named user accounts.
+Additional users may be added at $200 per user per month.
+
+2. TERM
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and
+continue for a period of two (2) years ("Initial Term").
+
+2.2 Renewal. This Agreement shall automatically renew for successive one (1)
+year terms unless either party provides written notice of non-renewal at least
+thirty (30) days prior to the end of the then-current term.
+
+3. FEES AND PAYMENT
+
+3.1 Subscription Fee. Subscriber shall pay Provider an annual subscription fee
+of $96,000, billed monthly at $8,000 per month.
+
+3.2 Payment Terms. Invoices are due within fifteen (15) days of the invoice date.
+Late payments shall accrue interest at 2% per month.
+
+3.3 Fee Adjustments. Provider may adjust fees at renewal upon sixty (60) days
+prior written notice.
+
+4. DATA AND PRIVACY
+
+4.1 Subscriber Data. Subscriber retains all rights to data it uploads to the
+Platform ("Subscriber Data"). Provider shall not use Subscriber Data for any
+purpose other than providing the Services.
+
+4.2 Aggregated Data. Provider may use anonymized, aggregated data derived from
+Subscriber's use of the Platform for product improvement and industry reporting.
+
+4.3 Data Retention. Provider shall retain Subscriber Data for ninety (90) days
+following termination, after which it shall be deleted.
+
+4.4 Security. Provider shall implement industry-standard security measures
+including SOC 2 Type II compliance and encryption at rest and in transit.
+
+5. SERVICE LEVELS
+
+5.1 Uptime. Provider guarantees ninety-nine percent (99%) Platform uptime
+measured monthly, excluding scheduled maintenance.
+
+5.2 Scheduled Maintenance. Provider shall provide seventy-two (72) hours advance
+notice of scheduled maintenance.
+
+5.3 Service Credits. For each hour of unscheduled downtime beyond the guaranteed
+uptime, Subscriber shall receive a credit equal to one day's subscription fee.
+
+6. INTELLECTUAL PROPERTY
+
+6.1 Platform Ownership. Provider retains all rights to the Platform and its
+underlying technology.
+
+6.2 Subscriber Data. Subscriber retains all rights to Subscriber Data.
+
+6.3 Feedback. Subscriber grants Provider a perpetual license to use any
+feedback or suggestions provided by Subscriber to improve the Platform.
+
+7. CONFIDENTIALITY
+
+7.1 Each party shall hold the other party's Confidential Information in strict
+confidence. Obligations survive termination for three (3) years.
+
+8. INDEMNIFICATION
+
+8.1 Provider Indemnification. Provider shall indemnify Subscriber against
+third-party claims that the Platform infringes any intellectual property rights.
+
+8.2 Subscriber Indemnification. Subscriber shall indemnify Provider against
+claims arising from Subscriber Data or Subscriber's misuse of the Platform.
+
+9. LIMITATION OF LIABILITY
+
+9.1 Liability Cap. Provider's aggregate liability shall not exceed the total
+subscription fees paid by Subscriber in the twelve (12) months preceding the
+claim, or $96,000, whichever is less.
+
+9.2 Exclusions. Neither party shall be liable for indirect, incidental, special,
+punitive, or consequential damages.
+
+10. TERMINATION
+
+10.1 Termination for Convenience. Either party may terminate this Agreement upon
+thirty (30) days prior written notice.
+
+10.2 Termination for Cause. Either party may terminate immediately upon written
+notice if the other party materially breaches and fails to cure within fifteen
+(15) days of written notice.
+
+10.3 Suspension. Provider may suspend access to the Platform immediately upon
+non-payment of fees overdue by more than thirty (30) days.
+
+11. GOVERNING LAW
+
+11.1 This Agreement shall be governed by the laws of the State of Georgia,
+without regard to conflict of laws principles. Disputes shall be resolved in
+Fulton County, Georgia.
+
+12. GENERAL PROVISIONS
+
+12.1 Entire Agreement. This Agreement constitutes the entire agreement between
+the parties regarding the subject matter hereof.
+
+12.2 Amendment. Amendments must be in writing and signed by both parties.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective
+Date.
+
+STREAMLINE ANALYTICS INC.        MEDIACORP BROADCASTING LLC
+
+By: ___________________________   By: ___________________________
+Name: Angela Foster               Name: Tyler Nguyen
+Title: Chief Executive Officer    Title: Vice President, Technology
+Date: June 1, 2024                Date: June 1, 2024

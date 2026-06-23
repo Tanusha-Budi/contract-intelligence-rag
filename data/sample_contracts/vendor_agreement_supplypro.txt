@@ -1,0 +1,128 @@
+VENDOR AGREEMENT
+
+This Vendor Agreement ("Agreement") is entered into as of April 15, 2024
+("Effective Date") by and between:
+
+SupplyPro Logistics Inc., a Georgia corporation with offices at
+200 Peachtree Street NE, Suite 3000, Atlanta, GA 30303 ("Vendor"), and
+
+Hartwell Retail Holdings LLC, a Delaware limited liability company with offices at
+888 Fifth Avenue, New York, NY 10022 ("Buyer").
+
+1. SUPPLY OF GOODS
+
+1.1 Purchase Orders. Buyer shall issue purchase orders specifying the goods,
+quantities, delivery dates, and delivery locations. Each accepted purchase order
+forms a binding contract under this Agreement.
+
+1.2 Acceptance. Vendor shall confirm acceptance of each purchase order within
+three (3) business days. Silence shall not constitute acceptance.
+
+1.3 Specifications. All goods supplied shall conform to the specifications set
+forth in each purchase order and to applicable industry standards.
+
+2. TERM
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and continue
+for a period of three (3) years ("Initial Term").
+
+2.2 Renewal. Upon expiration of the Initial Term, this Agreement shall automatically
+renew for successive one-year periods unless either party provides written notice
+of non-renewal at least sixty (60) days prior to the end of the then-current term.
+
+3. PRICING AND PAYMENT
+
+3.1 Pricing. Prices shall be as set out in the applicable purchase order. Vendor
+shall provide at least ninety (90) days written notice of any price increases.
+
+3.2 Payment Terms. Buyer shall pay undisputed invoices within forty-five (45) days
+of receipt of goods and correct invoice.
+
+3.3 Disputed Invoices. Buyer shall notify Vendor of any disputed invoice within
+ten (10) business days of receipt, specifying the basis for the dispute.
+
+4. DELIVERY AND TITLE
+
+4.1 Delivery. Vendor shall deliver goods to the location specified in each purchase
+order. Risk of loss passes to Buyer upon delivery.
+
+4.2 Title. Title to goods passes to Buyer upon full payment of the applicable
+invoice.
+
+4.3 Inspection. Buyer shall inspect goods within five (5) business days of delivery
+and notify Vendor of any defects or non-conformance within that period.
+
+5. WARRANTIES
+
+5.1 Product Warranty. Vendor warrants that all goods delivered shall be free from
+defects in materials and workmanship for a period of twelve (12) months from
+the date of delivery.
+
+5.2 Compliance Warranty. Vendor warrants that all goods comply with applicable
+laws, regulations, and safety standards.
+
+5.3 Remedies. In the event of a warranty breach, Vendor shall, at its option,
+repair or replace the defective goods or refund the purchase price.
+
+6. CONFIDENTIALITY
+
+6.1 Obligations. Each party agrees to keep confidential all non-public information
+received from the other party, including pricing, forecasts, and business plans.
+
+6.2 Duration. Confidentiality obligations shall survive termination of this
+Agreement for a period of three (3) years.
+
+7. LIMITATION OF LIABILITY
+
+7.1 Cap. VENDOR'S AGGREGATE LIABILITY TO BUYER ARISING OUT OF OR RELATED TO THIS
+AGREEMENT SHALL NOT EXCEED THE TOTAL VALUE OF PURCHASE ORDERS PLACED IN THE
+TWELVE (12) MONTHS PRECEDING THE CLAIM, BUT IN NO EVENT MORE THAN TWO HUNDRED
+THOUSAND DOLLARS ($200,000).
+
+7.2 Exclusion. IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR LOSS OF PROFITS,
+LOSS OF BUSINESS, OR ANY INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES.
+
+8. INDEMNIFICATION
+
+8.1 By Vendor. Vendor shall indemnify, defend, and hold harmless Buyer from any
+third-party claims arising from defective goods, product liability, or Vendor's
+violation of applicable law.
+
+8.2 By Buyer. Buyer shall indemnify, defend, and hold harmless Vendor from any
+third-party claims arising from Buyer's misuse of the goods or violation of
+applicable law.
+
+9. TERMINATION
+
+9.1 Termination for Convenience. Either party may terminate this Agreement upon
+sixty (60) days prior written notice to the other party.
+
+9.2 Termination for Cause. Either party may terminate immediately upon written
+notice if the other party becomes insolvent, files for bankruptcy, or materially
+breaches this Agreement and fails to cure such breach within twenty (20) days
+of written notice.
+
+9.3 Outstanding Orders. Termination shall not affect purchase orders accepted
+prior to the termination notice, which shall continue to be fulfilled.
+
+10. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the State of Georgia. Any disputes
+shall be resolved exclusively in the state or federal courts located in Fulton
+County, Georgia.
+
+11. FORCE MAJEURE
+
+Neither party shall be liable for delays or failures in performance caused by
+events beyond its reasonable control, including natural disasters, strikes,
+government actions, or supply chain disruptions.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first
+written above.
+
+SUPPLYPRO LOGISTICS INC.               HARTWELL RETAIL HOLDINGS LLC
+
+By: _________________________          By: _________________________
+Name: James Okonkwo                    Name: Patricia Shields
+Title: Chief Executive Officer         Title: Vice President, Procurement
+Date: April 15, 2024                   Date: April 15, 2024

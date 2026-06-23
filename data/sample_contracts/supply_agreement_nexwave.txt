@@ -1,0 +1,137 @@
+SUPPLY AGREEMENT
+
+This Supply Agreement ("Agreement") is entered into as of August 1, 2024
+("Effective Date") by and between:
+
+NexWave Semiconductor Inc., a California corporation with its principal place
+of business at 2200 Silicon Valley Blvd, Santa Clara, CA 95054 ("Supplier"), and
+
+GlobalSupply Electronics Corp., a Minnesota corporation with its principal
+place of business at 700 Technology Drive, Minneapolis, MN 55401 ("Buyer").
+
+RECITALS
+
+Supplier manufactures semiconductor components and related electronic parts.
+Buyer desires to purchase such components for integration into its electronic
+products.
+
+1. SUPPLY OBLIGATION
+
+1.1 Supply. Supplier shall supply Buyer with the semiconductor components
+described in Exhibit A ("Products") pursuant to the terms of this Agreement.
+
+1.2 Exclusivity. For the Products listed in Exhibit A-1, Supplier agrees that
+Buyer shall be its exclusive customer in the consumer electronics segment for
+the term of this Agreement.
+
+1.3 Forecasts. Buyer shall provide Supplier with rolling twelve (12) month
+non-binding forecasts, updated monthly.
+
+2. TERM
+
+2.1 Initial Term. This Agreement shall commence on the Effective Date and
+continue for a period of three (3) years ("Initial Term").
+
+2.2 Renewal. This Agreement shall automatically renew for successive one (1)
+year terms unless either party provides written notice of non-renewal at least
+ninety (90) days prior to the end of the then-current term.
+
+3. PRICING AND PAYMENT
+
+3.1 Pricing. Prices are set forth in Exhibit B and are firm for the first twelve
+(12) months. Thereafter, either party may request a price review with sixty (60)
+days notice.
+
+3.2 Volume Discounts. Buyer shall receive a five percent (5%) discount on orders
+exceeding $1,000,000 per quarter.
+
+3.3 Payment Terms. Buyer shall pay invoices within forty-five (45) days of
+delivery and acceptance.
+
+4. PURCHASE ORDERS AND DELIVERY
+
+4.1 Orders. Buyer shall issue purchase orders at least eight (8) weeks prior
+to the required delivery date.
+
+4.2 Delivery. Supplier shall deliver Products DDP (Delivered Duty Paid) to
+Buyer's facility in Minneapolis.
+
+4.3 Shortfall. If Supplier is unable to fulfill an order, it shall notify Buyer
+within five (5) business days of order confirmation and provide an estimated
+delivery date.
+
+5. QUALITY AND WARRANTIES
+
+5.1 Quality Standards. All Products shall conform to the specifications in
+Exhibit A and applicable industry standards.
+
+5.2 Warranty. Supplier warrants Products against defects in materials and
+workmanship for twenty-four (24) months from delivery.
+
+5.3 Inspection. Buyer shall inspect Products within fifteen (15) days of
+delivery and notify Supplier of any defects.
+
+6. INTELLECTUAL PROPERTY
+
+6.1 No Transfer. Nothing in this Agreement transfers any intellectual property
+rights to Buyer.
+
+6.2 Custom Components. For any custom components developed for Buyer, Supplier
+and Buyer shall jointly own any resulting intellectual property.
+
+7. CONFIDENTIALITY
+
+7.1 Each party shall maintain the confidentiality of the other party's
+proprietary information. Obligations survive termination for three (3) years.
+
+8. INDEMNIFICATION
+
+8.1 Supplier Indemnification. Supplier shall indemnify Buyer against claims that
+Products infringe third-party intellectual property rights.
+
+8.2 Buyer Indemnification. Buyer shall indemnify Supplier against claims arising
+from Buyer's modification of Products or their integration into Buyer's products.
+
+9. LIMITATION OF LIABILITY
+
+9.1 Liability Cap. Supplier's aggregate liability shall not exceed the greater
+of (a) the total amount paid by Buyer in the six (6) months preceding the claim,
+or (b) $500,000.
+
+9.2 Exclusions. Neither party shall be liable for indirect, incidental, or
+consequential damages, including loss of profits or production downtime.
+
+10. TERMINATION
+
+10.1 Termination for Convenience. Either party may terminate this Agreement upon
+one hundred twenty (120) days prior written notice.
+
+10.2 Termination for Cause. Either party may terminate immediately upon written
+notice if the other party materially breaches and fails to cure within thirty
+(30) days of written notice.
+
+10.3 Effect of Termination. Buyer shall pay for all Products delivered prior to
+termination. Outstanding purchase orders accepted prior to notice of termination
+shall be fulfilled.
+
+11. GOVERNING LAW
+
+11.1 This Agreement shall be governed by the laws of the State of California.
+Disputes shall be resolved in Santa Clara County, California.
+
+12. GENERAL PROVISIONS
+
+12.1 Entire Agreement. This Agreement is the entire agreement regarding the
+supply of Products.
+
+12.2 Amendment. Amendments require written agreement signed by both parties.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective
+Date.
+
+NEXWAVE SEMICONDUCTOR INC.        GLOBALSUPPLY ELECTRONICS CORP.
+
+By: ___________________________   By: ___________________________
+Name: Dr. Arun Patel              Name: Christine Walsh
+Title: Chief Executive Officer    Title: Vice President, Procurement
+Date: August 1, 2024              Date: August 1, 2024
